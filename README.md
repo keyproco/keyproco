@@ -14,12 +14,6 @@ Developer & DevOps | Cloud Native Enthusiast
 <h3 align="center">⚙️ Additional Tools & Technologies</h3>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=helm,gitlab,githubactions" height="35" alt="Additional Technologies" />
+  <img src="https://skillicons.dev/icons?i=RabbitMQ,redis,helm,githubactions" height="35" alt="Additional Technologies" />
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Terragrunt-844FBA?style=flat-square&logo=terraform&logoColor=white" alt="Terragrunt" />
-  <img src="https://img.shields.io/badge/Argo_CD-EF7B4D?style=flat-square&logo=argo&logoColor=white" alt="Argo CD" />
-  <img src="https://img.shields.io/badge/Packer-02A8EF?style=flat-square&logo=packer&logoColor=white" alt="Packer" />
-  <img src="https://img.shields.io/badge/Renovate-1A1F6C?style=flat-square&logo=renovate&logoColor=white" alt="Renovate" />
-</p>
