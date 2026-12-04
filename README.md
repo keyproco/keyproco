@@ -1,30 +1,25 @@
+
 ## Hi there, I'm Abdenour 👋
 
 ### 🚀 About Me
+
 Developer & DevOps | Cloud Native Enthusiast
 
-<h2 align="center">🛠️ Tech Stack</h2>
+<h2 align="center">🛠️ Core Tech Stack</h2>
+
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=laravel" height="45" alt="Laravel" />
-  <img src="https://skillicons.dev/icons?i=nextjs" height="45" alt="Next.js" />
-  <img src="https://skillicons.dev/icons?i=docker" height="45" alt="Docker" />
-  <img src="https://skillicons.dev/icons?i=kubernetes" height="45" alt="Kubernetes" />
-  <img src="https://skillicons.dev/icons?i=terraform" height="45" alt="Terraform" />
-  <img src="https://skillicons.dev/icons?i=ansible" height="45" alt="Ansible" />
-  <img src="https://skillicons.dev/icons?i=gcp" height="45" alt="Google Cloud" />
+  <img src="https://skillicons.dev/icons?i=laravel,nextjs,docker,kubernetes,terraform,ansible,gcp" height="45" alt="Core Tech Stack" />
 </p>
 
-<!--
-**keyproco/keyproco** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h3 align="center">⚙️ Additional Tools & Technologies</h3>
 
-Here are some ideas to get you started:
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=helm,gitlab,githubactions" height="35" alt="Additional Technologies" />
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  <img src="https://img.shields.io/badge/Terragrunt-844FBA?style=flat-square&logo=terraform&logoColor=white" alt="Terragrunt" />
+  <img src="https://img.shields.io/badge/Argo_CD-EF7B4D?style=flat-square&logo=argo&logoColor=white" alt="Argo CD" />
+  <img src="https://img.shields.io/badge/Packer-02A8EF?style=flat-square&logo=packer&logoColor=white" alt="Packer" />
+  <img src="https://img.shields.io/badge/Renovate-1A1F6C?style=flat-square&logo=renovate&logoColor=white" alt="Renovate" />
+</p>
